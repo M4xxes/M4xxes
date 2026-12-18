@@ -8,9 +8,6 @@
 
 <img src="./cards/activity.svg" width="100%" alt="Contributions" />
 
-<a href="https://github.com/M4xxes"><img src="./cards/repo0.svg" width="49%" /></a>
-<a href="https://github.com/M4xxes"><img src="./cards/repo1.svg" width="49%" /></a>
-<a href="https://github.com/M4xxes"><img src="./cards/repo2.svg" width="49%" /></a>
-<a href="https://github.com/M4xxes"><img src="./cards/repo3.svg" width="49%" /></a>
+
 
 </div>
